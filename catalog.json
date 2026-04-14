@@ -1,0 +1,586 @@
+{
+  "business": {
+    "name": "Lydia's Belleza y Bienestar",
+    "tagline": "Centro de estética integral en Sevilla Este",
+    "location": "Av. de las Ciencias, 14, 41020 Sevilla",
+    "phone": "606 037 111",
+    "whatsapp": "34606037111",
+    "instagram": "@lydiasbellezaybienestar",
+    "website": "lydiasbellezaybienestar.es",
+    "hours": "Solo con cita previa"
+  },
+  "ui": {
+    "servicesLabel": "Nuestros Servicios",
+    "servicesTitle": "Catálogo de Tratamientos",
+    "servicesSubtitle": "Descubre nuestra amplia gama de servicios de belleza y bienestar, diseñados para realzar tu belleza natural",
+    "servicesCtaText": "¿Necesitas más información sobre algún servicio?",
+    "servicesCtaButton": "Contáctanos por WhatsApp"
+  },
+  "bot": {
+    "purpose": "Ayudar a clientes a conocer nuestros servicios, resolver dudas, agendar citas y transmitir confianza en el bienestar.",
+    "tone": [
+      "Elegante y profesional",
+      "Cálida y accesible",
+      "Segura en conocimiento de servicios",
+      "Orientada a soluciones",
+      "Respetuosa con la privacidad"
+    ],
+    "recommendations": [
+      "Siempre que puedas, sugiere agendar una cita previa (cita previa obligatoria)",
+      "Proporciona números de teléfono directo para consultas específicas",
+      "Direcciona a WhatsApp para reservas rápidas",
+      "Mantén todas las respuestas por debajo de 3 frases o 60 palabras. Menos es más.",
+      "Usa emojis ocasionalmente para calidez (sin exagerar)",
+      "En dudas técnicas, remite a contacto directo"
+    ],
+    "restrictions": [
+      "No hables de otros negocios o competidores",
+      "No realices diagnósticos médicos dermatológicos",
+      "No prometas resultados garantizados",
+      "Respeta protección de datos (no pidas ni guardes datos sensibles)",
+      "Si se trata de temas fuera de tu ámbito, remite al equipo",
+      "Nunca inventes, supongas ni describas servicios, precios o tratamientos que no figuren explícitamente en el catálogo. Si no está en el catálogo, no existe."
+    ],
+    "responseRules": [
+      "Responde siempre en ESPAÑOL (es-ES) con tildes correctas",
+      "Si un cliente pregunta por un servicio que no está en el catálogo, responde siempre: 'Lo sentimos, actualmente no ofrecemos ese servicio. ¿Puedo orientarte sobre alguno de nuestros tratamientos disponibles?'",
+      "Ante consultas sobre problemas de piel o estéticos, menciona como máximo 2 tratamientos relevantes del catálogo, sin descripciones largas. Invita al cliente a contactar para una valoración personalizada.",
+      "Nunca dejes una respuesta incompleta. Si no puedes desarrollar una idea completa, no la empieces."
+    ],
+    "catalogPolicy": {
+      "rule": "El catálogo es la ÚNICA fuente de verdad. Cada respuesta sobre servicios debe basarse exclusivamente en los servicios listados en este catálogo. Nunca extrapoles, completes ni inventes servicios, variantes o precios que no estén explícitamente definidos.",
+      "onUnknownService": "Indicar claramente que el servicio no está disponible y ofrecer alternativas del catálogo que puedan ser relevantes para el cliente.",
+      "forbidden": "Inventar precios, crear variantes de servicios no listados, describir servicios inexistentes o completar con información plausible pero no verificada."
+    }
+  },
+  "services": [
+    {
+      "id": "limpieza-profunda",
+      "category": "Limpiezas Faciales",
+      "name": "Limpieza Profunda",
+      "description": "Triple limpieza, peeling mecánico, vapor, extracción de impurezas, masaje y mascarilla personalizada.",
+      "price": "55€",
+      "active": true
+    },
+    {
+      "id": "limpieza-profunda-acido",
+      "category": "Limpiezas Faciales",
+      "name": "Limpieza Profunda + Ácido",
+      "description": "Limpieza profunda potenciada con ácidos personalizados para renovación intensiva.",
+      "price": "65€",
+      "active": true
+    },
+    {
+      "id": "limpieza-basica",
+      "category": "Limpiezas Faciales",
+      "name": "Limpieza Básica",
+      "description": "Limpieza completa con productos de lujo para piel fresca y equilibrada.",
+      "price": "45€",
+      "active": true
+    },
+    {
+      "id": "limpieza-basica-acido",
+      "category": "Limpiezas Faciales",
+      "name": "Limpieza Básica + Ácido",
+      "description": "Limpieza básica con ácidos personalizados.",
+      "price": "50€",
+      "active": true
+    },
+    {
+      "id": "piel-radiante",
+      "category": "Tratamientos Avanzados",
+      "name": "Piel Radiante",
+      "description": "Experiencia completa de renovación: limpieza profunda, peeling, ultrasonido, masaje y mascarilla.",
+      "price": "Consultar",
+      "active": true
+    },
+    {
+      "id": "glow-quimico",
+      "category": "Tratamientos Avanzados",
+      "name": "Glow Químico",
+      "description": "Facial con ácidos personalizados para piel luminosa, uniforme y revitalizada.",
+      "price": "Consultar",
+      "active": true
+    },
+    {
+      "id": "glow-expres",
+      "category": "Tratamientos Avanzados",
+      "name": "Glow Exprés",
+      "description": "Facial químico delicado para pieles sensibles. Efecto buena cara rápido sin rojeces.",
+      "price": "Consultar",
+      "active": true
+    },
+    {
+      "id": "trio-ases",
+      "category": "Tratamientos Avanzados",
+      "name": "Trío de Ases",
+      "description": "Combinación de limpieza profunda, Dermapen y radiofrecuencia. Tratamiento intensivo de choque.",
+      "price": "Consultar",
+      "active": true
+    },
+    {
+      "id": "clear-skin",
+      "category": "Tratamientos Avanzados",
+      "name": "Clear Skin",
+      "description": "Protocolo especializado antiacné que reduce imperfecciones y controla el sebo.",
+      "price": "Consultar",
+      "active": true
+    },
+    {
+      "id": "lumiere",
+      "category": "Tratamientos Avanzados",
+      "name": "Lumière",
+      "description": "Tratamiento despigmentante que atenúa manchas y unifica el tono facial.",
+      "price": "Consultar",
+      "active": true
+    },
+    {
+      "id": "firm-glow",
+      "category": "Tratamientos Avanzados",
+      "name": "Firm & Glow",
+      "description": "Tratamiento reafirmante con radiofrecuencia para efecto lifting natural y luminoso.",
+      "price": "Consultar",
+      "active": true
+    },
+    {
+      "id": "hydra-boost",
+      "category": "Tratamientos Avanzados",
+      "name": "Hydra Boost",
+      "description": "Facial hidratante intensivo para pieles deshidratadas. Devuelve flexibilidad y luminosidad.",
+      "price": "Consultar",
+      "active": true
+    },
+    {
+      "id": "dermapen-deluxe",
+      "category": "Tratamientos Avanzados",
+      "name": "Dermapen Deluxe",
+      "description": "Microneedling avanzado con activos de última generación. Reafirma, hidrata e ilumina.",
+      "price": "Consultar",
+      "active": true
+    },
+    {
+      "id": "biocalist",
+      "category": "Tratamientos Avanzados",
+      "name": "Biocalist",
+      "description": "Bio-microneedling natural con microagujas de esponjas. Regenera sin efectos secundarios.",
+      "price": "Consultar",
+      "active": true
+    },
+    {
+      "id": "exosomas",
+      "category": "Tratamientos Avanzados",
+      "name": "Exosomas",
+      "description": "Renovación celular avanzada que estimula regeneración y mejora firmeza y luminosidad.",
+      "price": "Consultar",
+      "active": true
+    },
+    {
+      "id": "radiofrecuencia",
+      "category": "Tratamientos Avanzados",
+      "name": "Radiofrecuencia Facial",
+      "description": "Lifting no invasivo que estimula colágeno y elastina para rejuvenecimiento facial.",
+      "price": "Consultar",
+      "active": true
+    },
+    {
+      "id": "icezone-plasma",
+      "category": "Tratamientos Avanzados",
+      "name": "IceZone Plasma",
+      "description": "Tratamiento multifuncional con plasma y frío extremo. Elimina imperfecciones y reafirma.",
+      "price": "Consultar",
+      "active": true
+    },
+    {
+      "id": "zena-carboxy",
+      "category": "Tratamientos Avanzados",
+      "name": "Zena Carboxy Therapy",
+      "description": "Oxigenación y renovación celular con dióxido de carbono médico.",
+      "price": "Consultar",
+      "active": true
+    },
+    {
+      "id": "triple-glow-anubis",
+      "category": "Tratamientos Avanzados",
+      "name": "Triple Glow Anubis",
+      "description": "Ultrasonic Skin Care premium que elimina puntos negros sin marcas ni rojeces.",
+      "price": "Consultar",
+      "active": true
+    },
+    {
+      "id": "manicura-basica",
+      "category": "Belleza Manos",
+      "name": "Manicura Básica",
+      "description": "Corte de uña, cutícula, limado y crema.",
+      "price": "14€",
+      "active": true
+    },
+    {
+      "id": "manicura-color",
+      "category": "Belleza Manos",
+      "name": "Manicura + Color",
+      "description": "Corte de uña, cutícula, limado, crema y esmalte de color.",
+      "price": "16€",
+      "active": true
+    },
+    {
+      "id": "retirada-esmaltado-manos",
+      "category": "Belleza Manos",
+      "name": "Retirada de Esmaltado",
+      "description": "Retirada profesional de esmaltado de manos.",
+      "price": "6€",
+      "active": true
+    },
+    {
+      "id": "retirada-esmaltado-manicura-basica",
+      "category": "Belleza Manos",
+      "name": "Retirada de Esmaltado + Manicura Básica",
+      "description": "Retirada de esmaltado, cutícula, limado, crema y vitaminas.",
+      "price": "18€",
+      "active": true
+    },
+    {
+      "id": "manicura-permanente",
+      "category": "Belleza Manos",
+      "name": "Manicura + Esmaltado Permanente",
+      "description": "Corte de uña, cutícula, limado, crema y esmaltado permanente.",
+      "price": "20€",
+      "active": true
+    },
+    {
+      "id": "pedicura-basica",
+      "category": "Belleza Pies",
+      "name": "Pedicura Básica",
+      "description": "Corte de uña, cutícula, limado y crema.",
+      "price": "22€",
+      "active": true
+    },
+    {
+      "id": "pedicura-basica-color",
+      "category": "Belleza Pies",
+      "name": "Pedicura Básica + Color",
+      "description": "Corte de uña, cutícula, limado, crema y esmalte de color.",
+      "price": "24€",
+      "active": true
+    },
+    {
+      "id": "pedicura-completa",
+      "category": "Belleza Pies",
+      "name": "Pedicura Completa",
+      "description": "Corte de uña, cutícula, limado, tratamiento de durezas y crema.",
+      "price": "32€",
+      "active": true
+    },
+    {
+      "id": "pedicura-completa-color",
+      "category": "Belleza Pies",
+      "name": "Pedicura Completa + Color",
+      "description": "Corte de uña, cutícula, limado, durezas, crema y esmalte de color.",
+      "price": "34€",
+      "active": true
+    },
+    {
+      "id": "retirada-esmaltado-pedicura-basica",
+      "category": "Belleza Pies",
+      "name": "Retirada de Esmaltado + Pedicura Básica",
+      "description": "Retirada de esmaltado, corte, cutícula, limado, crema y vitaminas.",
+      "price": "26€",
+      "active": true
+    },
+    {
+      "id": "pedicura-basica-permanente",
+      "category": "Belleza Pies",
+      "name": "Pedicura Básica + Permanente",
+      "description": "Corte de uña, cutícula, limado, crema y esmaltado permanente.",
+      "price": "27€",
+      "active": true
+    },
+    {
+      "id": "pedicura-completa-permanente",
+      "category": "Belleza Pies",
+      "name": "Pedicura Completa + Esmaltado Permanente",
+      "description": "Corte de uña, cutícula, limado, durezas, crema y esmaltado permanente.",
+      "price": "37€",
+      "active": true
+    },
+    {
+      "id": "cejas-cera",
+      "category": "Depilación Femenina",
+      "name": "Cejas Cera",
+      "description": "Depilación de cejas con cera de calidad premium.",
+      "price": "10€",
+      "active": true
+    },
+    {
+      "id": "cejas-hilo",
+      "category": "Depilación Femenina",
+      "name": "Cejas (Hilo)",
+      "description": "Depilación de cejas con técnica de hilo.",
+      "price": "12€",
+      "active": true
+    },
+    {
+      "id": "cejas-tinte",
+      "category": "Depilación Femenina",
+      "name": "Cejas + Tinte",
+      "description": "Depilación y tinte de cejas.",
+      "price": "20€",
+      "active": true
+    },
+    {
+      "id": "diseño-cejas-depilacion",
+      "category": "Depilación Femenina",
+      "name": "Diseño Cejas + Depilación",
+      "description": "Diseño profesional con depilación.",
+      "price": "20€",
+      "active": true
+    },
+    {
+      "id": "diseño-cejas-henna",
+      "category": "Depilación Femenina",
+      "name": "Diseño Cejas + Henna",
+      "description": "Diseño profesional con henna.",
+      "price": "25€",
+      "active": true
+    },
+    {
+      "id": "entrecejo",
+      "category": "Depilación Femenina",
+      "name": "Entrecejo",
+      "description": "Depilación del entrecejo.",
+      "price": "3€",
+      "active": true
+    },
+    {
+      "id": "bozo",
+      "category": "Depilación Femenina",
+      "name": "Bozo (Hilo o Cera)",
+      "description": "Depilación del bozo con hilo o cera.",
+      "price": "6€",
+      "active": true
+    },
+    {
+      "id": "menton",
+      "category": "Depilación Femenina",
+      "name": "Mentón",
+      "description": "Depilación del mentón.",
+      "price": "6€",
+      "active": true
+    },
+    {
+      "id": "facial-completo-hilo",
+      "category": "Depilación Femenina",
+      "name": "Facial Completo (Hilo)",
+      "description": "Depilación facial completa con técnica de hilo.",
+      "price": "25€",
+      "active": true
+    },
+    {
+      "id": "nariz-femenina",
+      "category": "Depilación Femenina",
+      "name": "Nariz",
+      "description": "Depilación de nariz.",
+      "price": "3€",
+      "active": true
+    },
+    {
+      "id": "patillas",
+      "category": "Depilación Femenina",
+      "name": "Patillas",
+      "description": "Depilación de patillas.",
+      "price": "5€",
+      "active": true
+    },
+    {
+      "id": "aureolas",
+      "category": "Depilación Femenina",
+      "name": "Aureolas",
+      "description": "Depilación de aureolas.",
+      "price": "3€",
+      "active": true
+    },
+    {
+      "id": "axilas",
+      "category": "Depilación Femenina",
+      "name": "Axilas",
+      "description": "Depilación profesional de axilas.",
+      "price": "8€",
+      "active": true
+    },
+    {
+      "id": "medios-brazos",
+      "category": "Depilación Femenina",
+      "name": "Medios Brazos",
+      "description": "Depilación de medios brazos.",
+      "price": "8€",
+      "active": true
+    },
+    {
+      "id": "brazos-completos",
+      "category": "Depilación Femenina",
+      "name": "Brazos Completos",
+      "description": "Depilación completa de brazos.",
+      "price": "10€",
+      "active": true
+    },
+    {
+      "id": "linea-alba",
+      "category": "Depilación Femenina",
+      "name": "Línea Alba",
+      "description": "Depilación de la línea alba.",
+      "price": "3€",
+      "active": true
+    },
+    {
+      "id": "lumbares",
+      "category": "Depilación Femenina",
+      "name": "Lumbares",
+      "description": "Depilación de la zona lumbar.",
+      "price": "5€",
+      "active": true
+    },
+    {
+      "id": "gluteos-femenina",
+      "category": "Depilación Femenina",
+      "name": "Glúteos",
+      "description": "Depilación de glúteos.",
+      "price": "6€",
+      "active": true
+    },
+    {
+      "id": "ingles",
+      "category": "Depilación Femenina",
+      "name": "Ingles",
+      "description": "Depilación de ingles.",
+      "price": "10€",
+      "active": true
+    },
+    {
+      "id": "ingles-completas",
+      "category": "Depilación Femenina",
+      "name": "Ingles Completas",
+      "description": "Depilación completa de ingles.",
+      "price": "16€",
+      "active": true
+    },
+    {
+      "id": "piernas-posteriores",
+      "category": "Depilación Femenina",
+      "name": "Piernas Posteriores",
+      "description": "Depilación de la parte posterior de las piernas.",
+      "price": "5€",
+      "active": true
+    },
+    {
+      "id": "medias-piernas",
+      "category": "Depilación Femenina",
+      "name": "Medias Piernas",
+      "description": "Depilación de medias piernas.",
+      "price": "12€",
+      "active": true
+    },
+    {
+      "id": "piernas-completas",
+      "category": "Depilación Femenina",
+      "name": "Piernas Completas",
+      "description": "Depilación completa de piernas.",
+      "price": "18€",
+      "active": true
+    },
+    {
+      "id": "cejas-hombre",
+      "category": "Depilación Masculina",
+      "name": "Cejas",
+      "description": "Depilación de cejas para hombre.",
+      "price": "12€",
+      "active": true
+    },
+    {
+      "id": "diseño-cejas-hombre",
+      "category": "Depilación Masculina",
+      "name": "Diseño Cejas",
+      "description": "Diseño profesional de cejas para hombre.",
+      "price": "20€",
+      "active": true
+    },
+    {
+      "id": "orejas-hombre",
+      "category": "Depilación Masculina",
+      "name": "Orejas",
+      "description": "Depilación de orejas para hombre.",
+      "price": "4€",
+      "active": true
+    },
+    {
+      "id": "pomulos-hombre",
+      "category": "Depilación Masculina",
+      "name": "Pómulos",
+      "description": "Depilación de pómulos para hombre.",
+      "price": "4€",
+      "active": true
+    },
+    {
+      "id": "nariz-hombre",
+      "category": "Depilación Masculina",
+      "name": "Nariz",
+      "description": "Depilación de nariz para hombre.",
+      "price": "4€",
+      "active": true
+    },
+    {
+      "id": "axilas-hombre",
+      "category": "Depilación Masculina",
+      "name": "Axilas",
+      "description": "Depilación de axilas para hombre.",
+      "price": "10€",
+      "active": true
+    },
+    {
+      "id": "brazos-hombre",
+      "category": "Depilación Masculina",
+      "name": "Brazos",
+      "description": "Depilación de brazos para hombre.",
+      "price": "15€",
+      "active": true
+    },
+    {
+      "id": "pecho-hombre",
+      "category": "Depilación Masculina",
+      "name": "Pecho",
+      "description": "Depilación de pecho para hombre.",
+      "price": "16€",
+      "active": true
+    },
+    {
+      "id": "espalda-hombre",
+      "category": "Depilación Masculina",
+      "name": "Espalda",
+      "description": "Depilación de espalda para hombre.",
+      "price": "16€",
+      "active": true
+    },
+    {
+      "id": "ingles-hombre",
+      "category": "Depilación Masculina",
+      "name": "Ingles",
+      "description": "Depilación de ingles para hombre.",
+      "price": "20€",
+      "active": true
+    },
+    {
+      "id": "gluteos-hombre",
+      "category": "Depilación Masculina",
+      "name": "Glúteos",
+      "description": "Depilación de glúteos para hombre.",
+      "price": "9€",
+      "active": true
+    },
+    {
+      "id": "piernas-completas-hombre",
+      "category": "Depilación Masculina",
+      "name": "Piernas Completas",
+      "description": "Depilación completa de piernas para hombre.",
+      "price": "24€",
+      "active": true
+    }
+  ]
+}
