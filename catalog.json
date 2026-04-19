@@ -58,7 +58,7 @@
       "id": "limpieza-profunda",
       "category": "Limpiezas Faciales",
       "name": "Limpieza Profunda",
-      "description": "Triple limpieza, peeling mecánico, vapor, extracción de impurezas, masaje y mascarilla personalizada.",
+      "description": "• TRIPLE LIMPIEZA\n• Leche limpiadora\n• Limpiador jabonoso de oro\n• Limpiador detox emulsionado\n• Doble peeling mecánico\n• Vapor\n• Extracciones puntos negros con pala ultrasónica\n• Concentrados y principios activos personalizados\n• Masaje\n• Mascarilla personalizada\n• Crema final",
       "price": "55€",
       "active": true
     },
@@ -66,23 +66,15 @@
       "id": "limpieza-profunda-acido",
       "category": "Limpiezas Faciales",
       "name": "Limpieza Profunda + Ácido",
-      "description": "Limpieza profunda potenciada con ácidos personalizados para renovación intensiva.",
+      "description": "• TRIPLE LIMPIEZA\n• Leche limpiadora\n• Limpiador jabonoso de oro\n• Limpiador detox emulsionado\n• Doble peeling mecánico\n• Vapor\n• Extracciones de puntos negros con pala ultrasónica\n• Ácidos\n• Concentrados y principios activos personalizados\n• Masaje\n• Mascarilla personalizada\n• Crema facial",
       "price": "65€",
-      "active": true
-    },
-    {
-      "id": "limpieza-basica",
-      "category": "Limpiezas Faciales",
-      "name": "Limpieza Básica",
-      "description": "Limpieza completa con productos de lujo para piel fresca y equilibrada.",
-      "price": "45€",
       "active": true
     },
     {
       "id": "limpieza-basica-acido",
       "category": "Limpiezas Faciales",
       "name": "Limpieza Básica + Ácido",
-      "description": "Limpieza básica con ácidos personalizados.",
+      "description": "• TRIPLE LIMPIEZA\n• Leche limpiadora\n• Limpiador jabonoso de oro limpiador detox emulsionado\n• Doble peeling mecánico\n• Ácidos\n• Concentrados y principios activos personalizados\n• Masaje\n• Mascarilla personalizada\n• Crema facial",
       "price": "50€",
       "active": true
     },
@@ -361,7 +353,7 @@
     {
       "id": "menton",
       "category": "Depilación Femenina",
-      "name": "Mentón",
+      "name": "Mentón (Hilo o Cera)",
       "description": "Depilación del mentón.",
       "price": "6€",
       "active": true
@@ -451,14 +443,6 @@
       "category": "Depilación Femenina",
       "name": "Ingles",
       "description": "Depilación de ingles.",
-      "price": "10€",
-      "active": true
-    },
-    {
-      "id": "ingles-completas",
-      "category": "Depilación Femenina",
-      "name": "Ingles Completas",
-      "description": "Depilación completa de ingles.",
       "price": "16€",
       "active": true
     },
